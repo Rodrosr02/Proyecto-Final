@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <h1>Formularios</h1>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-inner">
+            <a href="index.html">Inicio</a>
+            <a href="tabla.html">Tablas</a>
+            <a href="listas.html">Listas</a>
+            <a href="formularios.html">Formularios</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="form-card">
+            <h2>Registro de usuario</h2>
+            <form>
+                <div class="field-group">
+
+                    <div class="field">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" placeholder="Digite nombre completo..." required>
+                    </div>
+
+                    <div class="field">
+                        <label for="telefono">Número móvil</label>
+                        <input type="tel" id="telefono" placeholder="+57 300 000 0000" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="fecha">Fecha de nacimiento</label>
+                        <input type="date" id="fecha">
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="correo@ejemplo.com" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="color">Color favorito</label>
+                        <input type="color" id="color" value="#0071e3">
+                    </div>
+
+                    <div class="field">
+                        <label for="peso">Peso (kg)</label>
+                        <input type="number" id="peso" value="30" min="1" max="300">
+                    </div>
+
+                    <div class="field">
+                        <label for="pass">Contraseña</label>
+                        <input type="password" id="pass" placeholder="••••••••">
+                    </div>
+
+                    <fieldset>
+                        <legend>Estado Civil</legend>
+                        <div class="radio-group">
+                            <label><input type="radio" name="estado" value="soltero"> Soltero</label>
+                            <label><input type="radio" name="estado" value="casado"> Casado</label>
+                            <label><input type="radio" name="estado" value="separado"> Separado</label>
+                            <label><input type="radio" name="estado" value="viudo"> Viudo</label>
+                            <label><input type="radio" name="estado" value="union"> Unión libre</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Desea información de:</legend>
+                        <div class="check-group">
+                            <label><input type="checkbox"> Deportes</label>
+                            <label><input type="checkbox"> Lenguajes</label>
+                            <label><input type="checkbox"> Política</label>
+                            <label><input type="checkbox"> Tecnología</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="ciudad">Ciudad de residencia</label>
+                        <select id="ciudad">
+                            <option>Medellín</option>
+                            <option>Bogotá</option>
+                            <option>Cali</option>
+                            <option>Cartagena</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="comentarios">Comentarios</label>
+                        <textarea id="comentarios" placeholder="Escribe aquí tu comentario..."></textarea>
+                    </div>
+
+                </div>
+
+                <div class="form-actions">
+                    <input type="submit" value="Enviar formulario" class="btn-primary">
+                    <input type="reset" value="Reiniciar" class="btn-secondary">
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <p><strong>Santiago Rodriguez Rojas</strong></p>
+            <p>sanrodriguez@cesde.net</p>
+            <p>+57 313 636 6379</p>
+        </div>
+    </footer>
+
+</body>
+</html>

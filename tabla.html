@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <h1>Tablas</h1>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-inner">
+            <a href="index.html">Inicio</a>
+            <a href="tabla.html">Tablas</a>
+            <a href="listas.html">Listas</a>
+            <a href="formularios.html">Formularios</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2 class="section-heading">Tabla 1</h2>
+            <div class="table-wrapper">
+                <table>
+                    <caption>Información Empresarial</caption>
+                    <thead>
+                        <tr>
+                            <th>Jefe departamento</th>
+                            <th>Jefe sección</th>
+                            <th>Empleados</th>
+                            <th>Edad empleados</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Juan Alberto Chan</td>
+                            <td>Martín López</td>
+                            <td>Liliana García</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>Luis Morales</td>
+                            <td>Marina Ramírez</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>Diana Rodríguez</td>
+                            <td>Carlos Hernández</td>
+                            <td>Juan García</td>
+                            <td>35</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">Luis Pérez</td>
+                            <td>Diego Gutiérrez</td>
+                            <td>47</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-heading">Tabla 2</h2>
+            <div class="table-wrapper">
+                <table>
+                    <tbody>
+                        <tr>
+                            <td colspan="2" class="cell-accent"><strong>Nombre</strong></td>
+                            <td></td>
+                        </tr>
+                        <tr><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-heading">Tabla 3</h2>
+            <div class="table-wrapper">
+                <table>
+                    <tbody>
+                        <tr>
+                            <td rowspan="3" class="cell-accent"><strong>Abril</strong></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr><td></td><td></td></tr>
+                        <tr><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td></tr>
+                        <tr><td></td><td></td><td></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-heading">Tabla 4</h2>
+            <div class="table-wrapper">
+                <table>
+                    <tbody>
+                        <tr>
+                            <td colspan="3" class="cell-accent"><strong>2022</strong></td>
+                        </tr>
+                        <tr><td></td><td></td><td></td></tr>
+                        <tr>
+                            <td colspan="2" rowspan="2" class="cell-accent"><strong>Fiesta</strong></td>
+                            <td></td>
+                        </tr>
+                        <tr><td></td></tr>
+                        <tr><td></td><td></td><td></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-heading">Tabla 5 — Países por región</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Región</th>
+                            <th>País</th>
+                            <th>Relacionado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="3">Países Europeos</td>
+                            <td>España</td>
+                            <td>Madrid</td>
+                        </tr>
+                        <tr>
+                            <td>Francia</td>
+                            <td>París</td>
+                        </tr>
+                        <tr>
+                            <td>Reino Unido</td>
+                            <td>Londres</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3">América del Norte</td>
+                            <td>EEUU</td>
+                            <td>Jamaica</td>
+                        </tr>
+                        <tr>
+                            <td>Canadá</td>
+                            <td>Cuba</td>
+                        </tr>
+                        <tr>
+                            <td>México</td>
+                            <td>Groenlandia</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">América del Sur</td>
+                            <td>Colombia</td>
+                            <td>Brasil</td>
+                        </tr>
+                        <tr>
+                            <td>Argentina</td>
+                            <td>Chile</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <p><strong>Santiago Rodriguez Rojas</strong></p>
+            <p>sanrodriguez@cesde.net</p>
+            <p>+57 313 636 6379</p>
+        </div>
+    </footer>
+
+</body>
+</html>
